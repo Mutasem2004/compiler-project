@@ -17,7 +17,7 @@ public class Main {
 
     public static void main(String[] args) throws IOException {
 
-        String path = "tests/test3.txt";
+        String path = "tests/flask.txt";
         CharStream input = fromFileName(path);
         PythonLexer lexer = new PythonLexer(input);
         CommonTokenStream tokens = new CommonTokenStream(lexer);
